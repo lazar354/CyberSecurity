@@ -1,0 +1,384 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #f9f9f9;
+}
+
+
+.pre-header {
+    background-color: #111618;
+    height: 60px;
+    color: #fff;
+    padding-top: 15px;
+    
+    clip-path: polygon(50% 0%, 100% 0, 100% 100%, 75% 100%, 3% 100%, 0 9%, 0 0);
+
+}
+.pre-header .secondary-menu {
+    list-style: none;
+    
+
+}
+.pre-header .secondary-menu li {
+    display: inline-block;
+    margin-left: 15px;
+}
+.pre-header .secondary-menu li a {
+    color: #707374;
+    text-transform: uppercase;
+}
+ .main-nav .main-menu {
+    list-style: none;
+    margin-top: 20px;
+}
+.main-nav .main-menu li {
+    display: inline-block;
+    margin-left: 15px;
+}
+.main-nav .main-menu li a {
+    color: #767676;
+    text-transform: uppercase;
+}
+.main-nav .main-menu .free-quote-btn a {
+    background-color: #4f33f1;
+    border: 1px solid #4f33f1;
+    padding: 10px;
+    color: #fff;
+    transition: 0.3s;
+    clip-path: polygon(0 0, 100% 0, 100% 77%, 80% 100%, 0 100%);
+
+}
+.main-nav .main-menu .free-quote-btn a:hover {
+    color: #4f33f1;
+    background-color: transparent;
+    text-decoration: none;
+}
+
+.main-nav img {
+    margin-top: 10px;
+}
+.hero-section {
+    background-image: url('../images/hero.jpg.jpg') ;
+    padding-top: 115px;
+    padding-bottom: 116px;
+    background-size: cover;
+}
+.hero-section h1 {
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 76px;
+    margin-bottom: 40px;
+    
+}
+.hero-section p {
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 50px;
+}
+.hero-section a {
+    background-color: #4f33f1;
+    border: 1px solid #4f33f1;
+    padding: 10px;
+    color: #fff;
+    transition: 0.3s;
+    display: inline-block;
+    margin-bottom: 119px;
+    clip-path: polygon(0 0, 100% 0, 100% 77%, 80% 100%, 0 100%);
+}
+.hero-section a:hover {
+    color: #4f33f1;
+    background-color: transparent;
+    text-decoration: none;
+}
+.service-section {
+    padding-top: 115px;
+    padding-bottom: 115px;
+}
+.service-section h3 {
+    text-align: center;
+    color: #4c007b;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+.service-section h2 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 36px;
+    color: #343434;
+    font-weight: bold;
+}
+.service-section p {
+    text-align: center;
+    color: #858585;
+}
+.service-section .service-item {
+    background-color: #1b1f20;
+    box-shadow: 0 0 13px 0 rgba(0,0,0,0.5);
+    text-align: center;
+    color: #fff;
+    padding-bottom: 40px;
+    transition: 0.3s;
+    margin-top: 50px;
+    clip-path: polygon(50% 0%, 100% 0, 100% 90%, 90% 100%, 0 100%, 0% 60%, 0 0);
+}
+.service-section .service-item:hover {
+    background-color: #4c007b;
+    cursor: pointer;
+    margin-top: -20px;
+}
+
+.service-section .service-item h4 {
+   color: #fff;
+}
+.service-section .service-item p {
+    color: #a2a3a4;
+}
+.service-section .service-item a {
+    color: #fff;
+    text-align: center;
+    display: inline-block;
+    border: 2px solid #fff;
+    padding: 5px;
+    margin: 0 auto;
+    
+}
+.how-it-works-section {
+    text-align: center;
+    background-image: url(../images/works.jpg);
+    background-size: cover;
+    padding-top: 100px;
+    color: #fff;
+}
+.how-it-works-section h3 {
+    color: #0c93fe;
+    font-size: 12px;
+}
+.how-it-works-section h2{
+    color: #fff;
+    font-weight: bold;
+    font-size: 32px;
+}
+.how-it-works-section p {
+    color: #f8f6f8;
+    font-size: 18px;
+    font-weight: bold;
+}
+.how-it-works-section a {
+    position: relative;
+    bottom: -30px;
+    display: block;
+}
+.how-it-works-section .modal .modal-dialog {
+    max-width: 700px;
+}
+.how-it-works-section .modal .modal-dialog {
+    border-bottom: 0;
+}
+.customers-say-section {
+    padding-top: 121px;
+    padding-bottom: 100px;
+
+}
+.customers-say-section h2 {
+    padding-bottom: 30px;
+}
+.customers-say-section img{
+    width: 275px;
+    height: 360px;
+    padding-top: 30px;
+}
+.customers-say-section .testimonials {
+    background-size: cover;
+    height: 360px;
+    background-position: center;
+    color: #fff;
+}
+.customers-say-section .testimonials .testimonial-inner {
+    background-color: rgba(0,0,0,0.5);
+    height: 100%;
+    padding: 25px;
+    position: relative;
+    
+    
+}
+.customers-say-section .testimonials .testimonial-inner .testimonial-content {
+    position: absolute;
+    bottom: 25px;
+    
+}
+
+.customers-say-section .testimonials .testimonial-inner .testimonial-content::before {
+    content: "";
+    width: 3px;
+    height: 55px;
+    background-color: #fff;
+    position: absolute;
+    left: -10px;
+    top: 5px;
+}
+.about-section {
+    background-image: url(../images/about.jpg);
+    background-size: cover;
+    color: #fff;
+    padding-top: 115px;
+    padding-bottom: 130px;
+}
+.about-section ul {
+    
+    margin-left: 20px;
+    
+}
+.about-section h3 {
+    text-transform: uppercase;
+    font-size: 18px;
+    border-bottom: 1px dotted #7f7b8a;
+    padding-bottom: 15px;
+}
+.about-section h3:before {
+    content: "";
+    display: inline-block;
+    background-color: #315df7;
+    width: 10px;
+    height: 10px;
+    margin-right: 10px;
+    position: relative;
+    top: -2px;
+}
+.school-section {
+    padding-top: 100px;
+    padding-bottom: 125px;
+    text-align: center;
+    
+}
+.school-section h3 {
+    color: #2288fb;
+    padding-bottom: 38px;
+}
+.school-section h2 {
+    color: #343434;
+    font-weight: bold;
+    font-size: 30px;
+    padding-bottom: 27px;
+}
+.school-section p {
+    color: #b5b5b5;
+    font-size: 18px;
+    padding-bottom: 64px;
+}
+.school-section .school-inner {
+    background-image: url(../images/school.jpg.jpg);
+    background-size: cover;
+    clip-path: polygon(50% 0%, 100% 0, 100% 90%, 96% 100%, 0 100%, 0% 60%, 0 0);
+}
+.school-section .school-inner .school-overlay {
+    background-color: rgba(0,0,0,0.5);
+    height: 100%;
+    padding: 50px;
+    padding-top: 85px;
+    padding-bottom: 70px;
+    color: #fff;
+}
+.school-section .school-inner .school-overlay .conference-date span {
+    background-color: #1b7cfa;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-bottom: 3px;
+
+}
+.school-section .school-inner .school-overlay .conference-date h4 {
+ margin-top: 150px;
+}
+.school-section .school-inner .school-overlay .main-cta-btn {
+    margin-top: 30px;
+    display: inline-block;
+    background-color: #4f33f1;
+    border: 1px solid #4f33f1;
+    padding: 10px;
+    color: #fff !important;
+    transition: 0.3s;
+    clip-path: polygon(0 0, 100% 0, 100% 77%, 80% 100%, 0 100%);
+}
+.school-section .school-inner .school-overlay .main-cta-btn:hover {
+    color: #4f33f1;
+    background-color: #4f33f1;
+    text-decoration: none;
+}
+.contact-section {
+    background-image: url(../images/about.jpg);
+    padding-top: 100px;
+    padding-bottom: 100px;
+    color: #ffffff;
+    background-size: cover;
+}
+.contact-section h2, .contact-section p {
+    text-align: center;
+}
+.contact-section .contact-details {
+    text-align: left;
+}
+
+.contact-sectinon .contact-details h4 {
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.contact-sectinon .contact-details h4:before {
+    content: "";
+    display: inline-block;
+    background-color: #315df7;
+    width: 10px;
+    height: 10px;
+    margin-right: 10px;
+    position: relative;
+    top: -2px;
+}
+.contact-sectinon .contact-details p {
+    text-align: left;
+}
+
+.contact-section form {
+    background-color: rgba(0,0,0,0.5);
+    border: 1px solid rgba(255,255,255, 0.2);
+    padding: 70px;
+}
+.contact-section form textarea, .contact-section form input, .contact-section form button {
+    width: 100%;
+    border: 0;
+    outline: none;
+    margin-bottom: 15px;
+    height: 40px;
+
+}
+.contact-sectinon form textarea {
+    height: 80px;
+    
+    
+}
+
+.contact-section form button {
+    background-color: #108cfd;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: bold;
+    position: absolute;
+    width: 294px;
+    right: 368px;
+    padding: 78px;
+    text-align: center;
+    margin: 5px;
+    padding-top: 53px;
+    
+    
+    
+}
+.contact-section form label{
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+
